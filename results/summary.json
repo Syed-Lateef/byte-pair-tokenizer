@@ -1,0 +1,20 @@
+[
+  {
+    "Budget": "0 merges",
+    "Vocabulary": 256,
+    "Tokens": 87,
+    "Restored": 7
+  },
+  {
+    "Budget": "16 merges",
+    "Vocabulary": 272,
+    "Tokens": 68,
+    "Restored": 7
+  },
+  {
+    "Budget": "48 merges",
+    "Vocabulary": 304,
+    "Tokens": 55,
+    "Restored": 7
+  }
+]
