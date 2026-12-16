@@ -68,6 +68,8 @@ u  ·  n  ·  read  ·  able
 
 [Full measurements](results/comparison.csv) · [Summary](results/summary.json) · [Examples, chart data and available training traces](results/evidence.json)
 
+[Ordered merge rules](results/rules.json) make the tokenizer portable. Start with UTF-8 bytes. At step i, replace each non-overlapping occurrence of the listed pair by ID 256 + i. Stop after the selected number of merges.
+
 ## Limits
 
 This is a small constructed corpus. Restoring bytes proves reversibility, not language understanding.

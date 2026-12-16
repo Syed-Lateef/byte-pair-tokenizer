@@ -1,7 +1,8 @@
 """Learn a byte-pair vocabulary without a tokenizer library."""
 
 from collections import Counter
-from report import run, save
+import json
+from report import OUT, run, save
 
 TRAIN = [
     "play played playing player replay replaying",
@@ -106,6 +107,8 @@ def main():
                 "The base vocabulary covers all 256 bytes. A visible space is marked ␣. Escaped bytes combine to reconstruct unfamiliar scripts.",
             )
         )
+    # Every smaller vocabulary is a prefix of this ordered list.
+    (OUT / "rules.json").write_text(json.dumps(rules) + "\n")
     save(["Budget", "Vocabulary", "Tokens", "Restored"], runs)
 
 
